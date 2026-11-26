@@ -1,5 +1,5 @@
-# 💫 About Me:
-Hi, I'm Jakhongir 👋<br><br>I'm a full-stack developer living in Japan. I've been building web apps for about 3 years, working on everything from the database to the front end.<br><br>Most of that time went into a Sales Management System, the kind of tool a business runs on every day. It taught me to write code that's simple, reliable and easy to maintain.<br><br>Tech: Python · JavaScript · PHP · jQuery · HTML · CSS<br><br>I speak: Uzbek · Japanese · Turkish · some English
+Full-stack developer based in Japan with 3 years of experience building business web applications.
+Most recently built a Sales Management System, focusing on reliable, maintainable code.
 
 
 # 💻 Tech Stack:
